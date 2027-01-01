@@ -1,0 +1,22 @@
+.main-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 1.5rem;
+}
+
+div[data-testid="stMetric"] {
+    background-color: #f3f6fa;
+    border: 1px solid #e3e8ef;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.source-note {
+    color: #777;
+    font-size: 0.85rem;
+}
